@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AD Français</title>
+<meta name="claude:search" content="AD Français, site de référence pour apprendre le français, organisé en rubriques. Première rubrique : tous les temps et modes verbaux, du présent au passé surcomposé, classés du plus utilisé au plus rare. Une carte de style métro mène à une page par temps : emplois, formation, conjugaison, exceptions, erreurs fréquentes et exercice. Explications en anglais et en russe, masquées par défaut (English and Russian help). Comprend un conjugueur de plus de 6 000 verbes avec leur traduction anglaise et la recherche d'une forme. Aussi : guide de conjugaison, Bescherelle, French tenses guide.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..110,400..750&family=Golos+Text:wght@400..700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111316);--ink:light-dark(#15181c,#eef0f2);--mut:light-dark(#565d66,#a5adb7);--line:light-dark(#dcdfe3,#30353c);--soft:light-dark(#f2f3f5,#1b1e23);--ok:light-dark(#00703c,#5fd39a);--ko:light-dark(#b3192b,#ff8d92)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+.ind{--c:#0a55c4;--on:#fff;--t:light-dark(#0a4db3,#8db8ff)}
+.con{--c:#ffd21f;--on:#15181c;--t:light-dark(#7a5a00,#ffd95a)}
+.sub{--c:#f26a1b;--on:#15181c;--t:light-dark(#ad4100,#ff9d63)}
+.imp{--c:#00804a;--on:#fff;--t:light-dark(#00703f,#5fd39a)}
+.non{--c:#4a515b;--on:#fff;--t:light-dark(#434a54,#c3cad3)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Archivo,"Golos Text","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0}h1,h2,h3{line-height:1.12;text-wrap:balance}
+a{color:inherit}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid light-dark(#0a55c4,#8db8ff);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:center;padding:10px max(16px,2vw);height:66px}
+header>a{font-weight:700;font-size:18px;text-decoration:none;white-space:nowrap}
+#menu{display:none;min-height:44px;padding:0 14px;border:0;border-radius:6px;background:var(--ink);color:var(--bg);font-weight:600;cursor:pointer}
+.find{position:relative;margin-left:auto;flex:0 1 420px}
+#q{width:100%;height:44px;border:1px solid var(--mut);border-radius:6px;background:var(--bg);padding:0 12px;font-size:16px}
+#res{position:absolute;top:50px;left:0;right:0;background:var(--bg);border:1px solid var(--mut);border-radius:6px;max-height:60vh;overflow:auto;box-shadow:0 8px 24px #0003}
+#res a{display:block;padding:10px 14px;text-decoration:none;border-bottom:1px solid var(--line)}#res a:hover{background:var(--soft)}#res p{padding:12px 14px;color:var(--mut)}#res small{color:var(--mut);font-size:14px}
+.wrap{display:grid;grid-template-columns:272px minmax(0,1fr)}
+nav.side{position:sticky;top:66px;height:calc(100vh - 66px);overflow:auto;border-right:1px solid var(--line);padding:14px 10px 40px}
+nav.side h3{font-size:14px;color:var(--mut);font-weight:500;padding:16px 10px 6px}
+nav.side a{display:flex;gap:10px;align-items:center;min-height:36px;padding:4px 10px;border-radius:6px;text-decoration:none;font-size:15.5px;line-height:1.25}
+nav.side a:hover{background:var(--soft)}nav.side a[aria-current]{background:var(--c,var(--ink));color:var(--on,var(--bg));font-weight:600}
+nav.side a[aria-current] i{background:var(--on)}
+i.dot{flex:none;width:11px;height:11px;border-radius:50%;background:var(--c)}
+.pad{padding-inline:clamp(16px,4vw,56px)}
+.in{max-width:1060px}
+.home{padding-block:clamp(24px,4vw,44px) 20px}
+h1{font-size:clamp(32px,5vw,50px);font-weight:700;letter-spacing:-.015em}
+.lead{font-size:18px;max-width:62ch;margin-top:12px}
+.map{overflow-x:auto;background:var(--soft);border-block:1px solid var(--line)}
+.map svg{display:block;width:100%;min-width:1000px;max-width:1240px;height:auto;font-family:inherit}
+.map a text{fill:var(--ink);font-size:15px;font-weight:600}.map a:hover text{text-decoration:underline}
+.map .st{fill:var(--bg);stroke:var(--ink);stroke-width:4}
+.lvl{padding-block:34px 6px}.lvl h2{font-size:28px}.lvl>div>p{color:var(--mut);margin:6px 0 14px;max-width:65ch}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) auto;gap:4px 22px;align-items:baseline;padding:14px 0;border-top:1px solid var(--line);text-decoration:none}
+.row strong{font-size:18.5px;display:flex;gap:10px;align-items:center;line-height:1.2}.row em{font-style:normal;color:var(--t);font-size:14.5px;white-space:nowrap}
+.row:hover strong{text-decoration:underline}
+.top{background:var(--c);color:var(--on);padding-block:clamp(24px,3.5vw,44px) 26px}
+.top p.md{font-weight:600;margin-bottom:6px}.top .lead{font-size:19px;line-height:1.4}
+.axe{position:relative;height:132px;margin-top:26px}
+.axe .l{position:absolute;left:0;right:0;top:64px;height:4px;background:currentColor;opacity:.55}
+.axe .now{position:absolute;left:50%;top:44px;height:44px;width:2px;background:currentColor}
+.axe .now span{position:absolute;top:67px;left:0;transform:translateX(-50%);font-size:14px}
+.axe .pt{position:absolute;top:54px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:var(--on);border:5px solid var(--c);box-shadow:0 0 0 3px var(--on)}
+.axe .span{position:absolute;top:57px;height:18px;border-radius:9px;background:var(--on)}
+.axe .tx{position:absolute;font-weight:600;line-height:1.2;font-size:16px;white-space:nowrap}
+.axe .e{position:absolute;font-size:14px;bottom:0}
+.sec{position:sticky;top:66px;z-index:3;background:var(--bg);display:flex;gap:6px;overflow-x:auto;border-bottom:1px solid var(--line);padding-block:6px;scrollbar-width:none}
+.sec button[aria-current]{background:var(--c);color:var(--on)}
+.sec button{flex:none;min-height:44px;border:0;background:none;padding:0 12px;border-radius:6px;cursor:pointer;font-weight:600}.sec button:not([aria-current]):hover{background:var(--soft)}
+section.p{scroll-margin-top:44px;padding-block:34px 4px}section.p>h2{font-size:27px;margin-bottom:16px}
+.use{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:0 40px}
+.use>div{border-top:1px solid var(--line);padding:14px 0 18px}.use h3,.exc h3{font-size:17.5px;margin-bottom:4px}
+.use p{color:var(--mut)}.use ul{list-style:none;padding:0;margin-top:6px}.use li{font-size:17.5px;margin-top:3px}
+b.v{color:var(--t);font-weight:700}
+.fo{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:18px;font-weight:600;margin-bottom:14px}
+.fo span{background:var(--c);color:var(--on);padding:9px 14px;border-radius:6px}
+.w{max-width:70ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
+.card{background:var(--soft);border-radius:8px;padding:14px 16px 16px}
+.card h3{font-size:18px;margin-bottom:8px}.card h3 a{text-underline-offset:3px;text-decoration-thickness:1px}
+.card div{display:flex;gap:7px;padding:2.5px 0;flex-wrap:wrap}.card span{color:var(--mut)}.card div b{font-weight:600}.card u{text-decoration:none;color:var(--t);font-weight:750}
+.card.ps div{display:block}.card.ps span{display:block;font-size:14px}
+.pick{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+.pick small{color:var(--mut);font-size:14.5px}
+.combo{position:relative;width:340px;max-width:100%}.combo input{width:100%;height:44px;border:1px solid var(--mut);border-radius:6px;background:var(--bg);padding:0 34px 0 12px;text-overflow:ellipsis;font-size:16px}
+.combo>i{position:absolute;right:14px;top:16px;width:9px;height:9px;border:solid var(--ink);border-width:0 2px 2px 0;transform:rotate(45deg);pointer-events:none}
+.list{position:absolute;z-index:2;top:49px;left:0;right:0;max-height:340px;overflow:auto;background:var(--bg);border:1px solid var(--mut);border-radius:6px;box-shadow:0 8px 24px #0003;padding:4px}
+.list p{padding:10px 10px 4px;color:var(--mut);font-size:14px}.list div{padding:9px 10px;border-radius:4px;cursor:pointer}.list div:hover,.list .on{background:var(--soft)}.list .on{font-weight:700}
+.card>p{font-size:14.5px;color:var(--mut);margin-top:8px}#s-co{min-height:60vh}
+.err{display:grid;gap:0}.err>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:4px 24px;border-top:1px solid var(--line);padding:13px 0}
+.err s{color:var(--ko);text-decoration-thickness:1px}.err small{font-size:15px;color:var(--mut)}.err p{font-size:17px}
+.mo{display:flex;flex-wrap:wrap;gap:8px 22px;list-style:none;padding:0;font-size:18px;font-weight:600}
+.tip{background:var(--soft);border-radius:8px;padding:16px 18px;margin-top:20px;max-width:72ch}.tip b:first-child{display:block}
+.qz>div{border-top:1px solid var(--line);padding:16px 0}.qz p{font-size:18px;font-weight:600}.qz .o{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.qz button{min-height:44px;padding:6px 16px;border:1.5px solid var(--mut);border-radius:6px;background:var(--bg);cursor:pointer;text-align:left}.qz button:hover:not(:disabled){background:var(--soft)}
+.qz .y{border-color:var(--ok);color:var(--ok);font-weight:700}.qz .n{border-color:var(--ko);color:var(--ko);text-decoration:line-through}.qz output{display:block;margin-top:10px}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding-block:40px 60px}.pn a{border-top:4px solid var(--c);padding-top:10px;text-decoration:none;font-weight:700;font-size:18px}.pn a:last-child{text-align:right}.pn small{display:block;font-weight:400;color:var(--mut);font-size:14.5px}.pn a:hover{text-decoration:underline}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:11px 16px 11px 0;border-top:1px solid var(--line)}th{color:var(--mut);font-weight:500;font-size:15px}
+.hd{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;margin-bottom:16px}.hd h2{font-size:27px}
+.lg{display:flex;gap:6px}.lg button{min-height:44px;padding:0 12px;border:1px solid var(--mut);border-radius:6px;background:none;cursor:pointer;font-size:15px}
+.lg button:not([aria-pressed=true]):hover{background:var(--soft)}.lg [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.top .lg{margin-top:16px}.top .lg button{border-color:currentColor}.top .lg button:not([aria-pressed=true]):hover{background:none;text-decoration:underline}.top .lg [aria-pressed=true]{background:var(--on);color:var(--c);border-color:var(--on)}
+.tr{display:none}[data-aide=en] .tr[lang=en],[data-aide=ru] .tr[lang=ru]{display:block}
+.use p.tr,.w.tr,.tip .tr,.err .tr{color:var(--ink);font-size:16px;margin-top:8px;padding:8px 12px;background:var(--soft);border-radius:6px;max-width:70ch}
+.tip .tr{background:var(--bg)}.err .tr{grid-column:1/-1;margin-top:4px}.top .tr{font-size:17.5px;margin-top:12px;max-width:62ch}
+.home .w.tr{margin-bottom:14px}.gl{color:var(--mut);font-weight:400;font-size:14.5px}.card h3 .gl,.list .gl{display:block}.card h3 .gl{margin-top:3px;line-height:1.3}.home .gl{font-size:20px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}
+.tile{background:var(--c);color:var(--on);border-radius:8px;padding:22px 24px 26px;text-decoration:none;min-height:170px;display:flex;flex-direction:column;justify-content:flex-end}
+.tile:first-child{grid-column:1/-1;min-height:250px}.tile strong{font-size:27px;line-height:1.12}.tile:first-child strong{font-size:clamp(34px,5vw,52px);letter-spacing:-.015em}.tile span{margin-top:8px;max-width:56ch}.tile:hover strong{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.tile svg{width:100%;height:70px;margin-bottom:auto}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.quick a{display:flex;gap:9px;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--mut);border-radius:6px;text-decoration:none;font-weight:600}.quick a:hover{background:var(--soft)}
+@media(max-width:640px){.tiles{grid-template-columns:minmax(0,1fr)}.tile{min-height:130px}}
+.pg ul{list-style:none;padding:0;margin:10px 0}.pg li{font-size:17.5px;margin-top:3px}.pg table{margin-top:14px}
+footer{color:var(--mut);font-size:14.5px;padding-block:26px 50px}
+@media(max-width:999px){.wrap{display:block}#menu{display:block}nav.side{display:none;position:fixed;inset:66px 0 0;height:auto;background:var(--bg);z-index:4;border:0;padding-inline:12px}nav.side a{min-height:44px}.open nav.side{display:block}}
+@media(max-width:640px){header>a{display:none}.find{flex:1}.row{grid-template-columns:minmax(0,1fr) auto}.row>span{grid-column:1/-1;grid-row:2}.err>div{grid-template-columns:minmax(0,1fr)}.axe .tx{font-size:14.5px}
+.stack thead{display:none}.stack tr{display:block;border-top:1px solid var(--line);padding:10px 0}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:700}}
+</style></head><body>
+<header><button id="menu" aria-expanded="false">Sommaire</button><a href="#accueil">AD Français</a>
+<div class="find"><input id="q" type="search" autocomplete="off" aria-label="Chercher un temps, un verbe ou une forme" placeholder="Temps, verbe ou forme"><div id="res" hidden></div></div></header>
+<div class="wrap"><nav class="side" aria-label="Sommaire"></nav><main id="app" tabindex="-1" style="outline:0"></main></div>
+<script>
+{
+/*DATA*/
+/*DICO*/
+/*CONJ*/
+/*RUBRIQUES*/
+/*GLOSES*/
+/*AIDE*/
+const $ = s => document.querySelector(s);
+const typo = s => s.replace(/(<[^>]*>)|'/g, (m, tag) => tag || '’').replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0').replace(/(^|[ >(])-(?=[a-zà-ÿ^])/g, '$1\u2011');
+const f = s => typo(s.replace(/\*([^*]+)\*/g, '<b class="v">$1</b>'));
+const slug = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ /g, '-').toLowerCase();
+const plain = s => slug(s).replace(/[’']/g, "'").replace(/-/g, ' ').trim();
+const by = Object.fromEntries(T.map(t => [t.id, t]));
+// Adresse de chaque verbe ; les homographes sans accent reçoivent un numéro (pécher, pêcher)
+const SLUG = {}, UNSLUG = {};
+[...FREQ, ...VERBS].forEach(v => { if (SLUG[v]) return; let s = slug(v).replace(/'/g, '-'), n = 1, x = s; while (UNSLUG[x]) x = s + '-' + ++n; SLUG[v] = x; UNSLUG[x] = v; });
+const KEY = VERBS.map(v => plain(v)), BARE = VERBS.map(v => plain(simple(v)));
+
+// Terminaison en couleur pour les temps simples, auxiliaire en couleur pour les temps composés
+const mark = (x, k, p = '') => {
+  if (COMP[k] || k === 'su' || k === 'fp' || k === 're' || k === 'ia') return x.replace(/^((?:(?:me|te|se|nous|vous) |[mts]')?)(\S+)/, '$1<u>$2</u>');
+  let r = {im:/(ais|ait|ions|iez|aient)$/, co:/r(ais|ait|ions|iez|aient)$/, fu:/r(ai|as|a|ons|ez|ont)$/, ps:/([aiu]s|[aiu]t|ins|int|ai|a|[âîû](?:n?mes|n?tes)|[èiu]n?rent)$/, si:/([aiu]n?ss\w+|[âîû]n?t)$/, sj:/(ions|iez|ent|es|e)$/, pr:/(ons|ez|ent|es|[esxtd])$/}[k];
+  if (k === 'pr' && /^il(,|$)/.test(p)) r = /([etd])$/;
+  return r ? x.replace(r, (m, e) => m.slice(0, m.length - e.length) + '<u>' + e + '</u>') : x;
+};
+const note = (v, c) => IL.has(v) ? `Verbe impersonnel : il existe seulement avec « il ». ${v === 'falloir' ? "Pour préciser la personne : il <u>me</u> faut, il <u>te</u> faut… ou il faut que je, que tu…" : 'Les autres personnes n\'existent pas.'}` : c && c.length < 6 ? 'Verbe défectif : les autres formes n\'existent pas ou ne s\'emploient plus.' : '';
+const card = (v, k, title, href, full) => { const c = conj(v, k), nt = !['nf','ge','ip','ia'].includes(k) && (full || v === 'falloir') ? note(v, c) : '';
+  return `<div class="card${k === 'nf' || k === 'ge' ? ' ps' : ''}"><h3><a href="${href}">${typo(title)}</a>${title === v ? G(v) : ''}</h3>${c && c.length ? c.map(([p, x]) => `<div><span>${typo(p)}</span><b>${typo(mark(x, k, p))}</b></div>`).join('') : `<div><span>Ce verbe ne s’emploie pas à ce temps.</span></div>`}${nt ? `<p>${typo(nt)}</p>` : ''}</div>`; };
+// Menu de verbes avec recherche : les plus fréquents d'abord, puis tout le dictionnaire
+// Traduction anglaise d'un infinitif
+const gl = v => 'to ' + (isRefl(v) ? GLR : GL)[simple(v)];
+const G = v => `<span class="gl" lang="en">${gl(v)}</span>`;
+// Aide en anglais et en russe : deux boutons par section, texte masqué tant qu'on ne le demande pas
+const LG = `<div class="lg" role="group" aria-label="Aide dans une autre langue"><button data-lg="en" lang="en" aria-pressed="false">English</button><button data-lg="ru" lang="ru" aria-pressed="false">Русский</button></div>`;
+const tr = g => ['en', 'ru'].map(l => `<p class="tr" lang="${l}">${f(g(l))}</p>`).join('');
+const hd = h => `<div class="hd"><h2>${h}</h2>${LG}</div>`;
+const lab = v => `${typo(v)} (${gl(v)})`; // menu fermé : « parler (to talk) »
+const combo = (id, v) => `<div class="combo"><input id="${id}" role="combobox" aria-expanded="false" aria-controls="${id}-l" aria-autocomplete="list" autocomplete="off" spellcheck="false" value="${lab(v)}" data-v="${v}"><i aria-hidden="true"></i><div class="list" id="${id}-l" role="listbox" hidden></div></div>`;
+const COUNT = VERBS.length.toLocaleString('fr-CA');
+
+// Carte : le temps va de gauche à droite, chaque ligne est un mode
+const X = 590, S = [ // id, x, y, position du nom, lignes du nom
+ ['plus-que-parfait',180,130,-1,['Plus-que-parfait']],['imparfait',340,80,-1,['Imparfait']],['passe-compose',340,180,1,['Passé composé']],['passe-surcompose',180,180,1,['Passé','surcomposé']],
+ ['passe-recent',498,130,-1,['Passé récent']],['present',X,130,-1,['Présent']],['futur-proche',700,130,-1,['Futur proche']],['futur-anterieur',835,130,1,['Futur antérieur']],['futur-simple',970,130,-1,['Futur simple']],
+ ['passe-anterieur',180,299,-1,['Passé antérieur']],['passe-simple',340,299,-1,['Passé simple']],
+ ['subjonctif-plus-que-parfait',180,379,-1,['Plus-que-parfait']],['subjonctif-passe',340,379,-1,['Passé']],['subjonctif-imparfait',480,379,-1,['Imparfait']],['subjonctif-present',X,379,-1,['Présent']],
+ ['conditionnel-passe',340,459,-1,['Passé']],['conditionnel-present',X,459,-1,['Présent']],
+ ['imperatif-present',X,539,-1,['Présent']],['imperatif-passe',835,539,-1,['Passé']],
+ ['infinitif',340,619,-1,['Infinitif']],['gerondif',X,619,-1,['Gérondif, participe']]];
+const map = () => { const L = (m, d, x = '') => `<path class="${m}" d="${d}" fill="none" stroke="var(--c)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" ${x}/>`;
+ const name = (m, y, t) => `<text class="${m}" x="20" y="${y + 5}" fill="var(--t)" font-size="17" font-weight="700">${t}</text>`;
+ return `<svg viewBox="0 0 1080 660" role="group" aria-label="Carte des temps : du passé à gauche au futur à droite">
+ <text x="180" y="32" font-size="15" fill="var(--mut)" text-anchor="middle">Passé</text><text x="${X}" y="32" font-size="15" fill="var(--ink)" font-weight="700" text-anchor="middle">Maintenant</text><text x="970" y="32" font-size="15" fill="var(--mut)" text-anchor="middle">Futur</text>
+ <path d="M${X} 42V84M${X} 142V342M${X} 391V422M${X} 471V502M${X} 551V582" stroke="var(--ink)" stroke-width="2" stroke-dasharray="3 6"/>
+ ${L('ind','M180 130H262L308 80H400L450 130H1010')}${L('ind','M180 180H400L450 130')}${L('ind','M180 299H340','stroke-opacity=".55"')}
+ ${L('sub','M180 379H720')}${L('con','M340 459H800')}${L('imp','M590 539H835')}${L('non','M340 619H720')}
+ ${name('ind',130,'Indicatif')}<text class="ind" x="20" y="304" fill="var(--t)" font-size="15">Indicatif littéraire</text>${name('sub',379,'Subjonctif')}${name('con',459,'Conditionnel')}${name('imp',539,'Impératif')}${name('non',619,'Sans personne')}
+ ${S.map(([id,x,y,d,l]) => `<a href="#${id}" aria-label="${by[id].n}"><rect x="${x-62}" y="${d<0?y-38:y-14}" width="124" height="${50+(l.length-1)*17}" fill="transparent"/><circle class="st" cx="${x}" cy="${y}" r="${by[id].v ? 9 : 12}"/>${l.map((s,i) => `<text x="${x}" y="${d<0?y-22:y+32+i*17}" text-anchor="middle">${s}</text>`).join('')}</a>`).join('')}</svg>`; };
+
+const axe = t => `<div class="axe" role="img" aria-label="Schéma : ${t.axe.map(a => a[a.length-2]).join(', ').replace(/"/g,'')}"><div class="l"></div><div class="now"><span>maintenant</span></div>${t.axe.map(a => {
+  const sp = a[0] === 'span', c = sp ? (a[1]+a[2])/2 : a[1], [tx, low] = a.slice(-2), left = c < 34, right = c > 66;
+  const pos = left ? `left:${sp ? a[1] : Math.max(0, c-3)}%` : right ? `right:${sp ? 100-a[2] : Math.max(0, 97-c)}%` : `left:${c}%;transform:translateX(-50%)`;
+  return (sp ? `<div class="span" style="left:${a[1]}%;width:${a[2]-a[1]}%"></div>` : `<div class="pt" style="left:${a[1]}%"></div>`) + `<div class="tx" style="${pos};top:${low ? 88 : 20}px">${typo(tx)}</div>`; }).join('')}<span class="e" style="left:0">passé</span><span class="e" style="right:0">futur</span></div>`;
+
+// Accueil du site : une grande case par rubrique
+const pied = `<footer class="pad">Dictionnaire de verbes tiré du projet libre <a href="https://github.com/bretttolbert/verbecc">verbecc</a> et vérifié avec le lexique Lefff. Les traductions anglaises donnent le sens le plus courant.</footer>`;
+const hub = () => `<div class="pad home"><div class="in"><h1>${SITE}</h1><p class="lead">Tout le français au même endroit, rubrique par rubrique.</p>
+ <div class="tiles">${RUBRIQUES.map((r, i) => `<a class="tile ${r.c}" href="#${r.id}">${i ? '' : '<svg viewBox="0 0 600 70" preserveAspectRatio="xMinYMid meet" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 46H130L160 16H270L300 46H588"/><g fill="var(--c)" stroke-width="5"><circle cx="12" cy="46" r="9"/><circle cx="215" cy="16" r="9"/><circle cx="350" cy="46" r="12"/><circle cx="460" cy="46" r="9"/><circle cx="586" cy="46" r="9"/></g></svg>'}<strong>${r.n}</strong><span>${typo(r.d)}</span></a>`).join('')}</div>
+ <section class="p"><h2>Les temps du quotidien</h2><div class="quick" style="margin-top:0">${T.filter(t => !t.v).map(t => `<a class="${t.m}" href="#${t.id}"><i class="dot"></i>${t.n}</a>`).join('')}</div></section></div></div>${pied}`;
+// Rubrique ajoutée dans rubriques.js : liste de ses pages, puis une page
+const pagesDe = r => PAGES.filter(p => p.r === r.id);
+const rubrique = r => `<div class="${r.c}"><div class="top pad"><div class="in"><h1>${r.n}</h1><p class="lead">${typo(r.d)}</p></div></div><div class="pad lvl"><div class="in">${pagesDe(r).map(p => `<a class="row ${r.c}" href="#${p.id}"><strong><i class="dot"></i>${typo(p.n)}</strong><span>${typo(p.res)}</span></a>`).join('')}</div></div></div>`;
+const page = p => { const r = RUBRIQUES.find(x => x.id === p.r), l = pagesDe(r), i = l.indexOf(p), a = l[i-1], b = l[i+1], aide = (o, c = 'tr') => o.en || o.ru ? tr(l => o[l] || '').replaceAll('"tr"', `"${c}"`) : '';
+ return `<article class="${r.c} pg"><div class="top pad"><div class="in"><p class="md">${r.n}</p><h1>${typo(p.n)}</h1><p class="lead">${typo(p.res)}</p>${p.en || p.ru ? LG : ''}${aide(p)}</div></div>
+ <div class="pad"><div class="in">${p.s.map(x => `<section class="p">${x.en || x.ru ? hd(typo(x.h)) : `<h2>${typo(x.h)}</h2>`}${(x.p || []).map(y => `<p class="w">${f(y)}</p>`).join('')}${x.ex ? `<ul>${x.ex.map(y => `<li>${f(y)}</li>`).join('')}</ul>` : ''}${aide(x, 'tr w')}${x.tb ? tab(...x.tb) : ''}${x.tip ? `<div class="tip"><b>Bon à savoir</b>${f(x.tip)}</div>` : ''}</section>`).join('')}
+ <nav class="pn" aria-label="Pages voisines">${a ? `<a href="#${a.id}"><small>Précédent</small>${typo(a.n)}</a>` : `<a href="#${r.id}"><small>Retour</small>${r.n}</a>`}${b ? `<a href="#${b.id}"><small>Suivant</small>${typo(b.n)}</a>` : `<a href="#accueil"><small>Retour</small>Accueil</a>`}</nav></div></div></article>`; };
+
+const home = () => `<div class="pad home"><div class="in"><h1>Les temps du français</h1><p class="lead">${typo(`Chaque ligne est un mode, chaque station est un temps. Choisissez une station, ou parcourez la liste du plus utilisé au plus rare.`)}</p></div></div>
+ <div class="map">${map()}</div>
+ ${NIVEAUX.map(([n, d], i) => `<div class="pad lvl"><div class="in"><h2>${n}</h2><p>${typo(d)}</p>${T.filter(t => t.v === i).map(t => `<a class="row ${t.m}" href="#${t.id}"><strong><i class="dot"></i>${t.n}</strong><span>${typo(t.res)}</span><em>${MODES[t.m]}</em></a>`).join('')}</div></div>`).join('')}
+ <div class="pad lvl"><div class="in"><h2>Outils</h2><p>Pour décider vite et vérifier une forme.</p>
+ <a class="row non" href="#choisir"><strong><i class="dot"></i>Choisir le bon temps</strong><span>${typo(`Passé composé ou imparfait, phrases avec si, indicatif ou subjonctif.`)}</span></a>
+ <a class="row non" href="#verbe-etre"><strong><i class="dot"></i>Conjugueur</strong><span>${COUNT} verbes à tous les temps.</span></a></div></div>
+ <p class="pad" style="padding-block:26px 0;color:var(--mut);font-size:14.5px">L’ordre des temps est un classement pratique selon l’usage courant, pas une statistique.</p>${pied}`;
+
+const tense = t => { const i = T.indexOf(t), a = T[i-1], b = T[i+1], A = AIDE[t.id];
+ return `<article class="${t.m}"><div class="top pad"><div class="in"><p class="md">${MODES[t.m]}, ${['usage quotidien','usage courant','rare ou littéraire'][t.v]}</p><h1>${t.n}</h1><p class="lead">${typo(t.res)}</p>${LG}${tr(l => A[l].r)}${axe(t)}</div></div>
+ <div class="sec pad">${[['em','Emplois'],['fo','Formation'],['co','Conjugaison'],['ex','Exceptions'],['pi','Erreurs fréquentes'],['qz','Exercice']].map(([k,n]) => `<button data-go="s-${k}">${n}</button>`).join('')}</div>
+ <div class="pad"><div class="in">
+ <section class="p" id="s-em">${hd('Quand l’employer')}<div class="use">${t.em.map(([h,p,x],j) => `<div><h3>${typo(h)}</h3>${p ? `<p>${f(p)}</p>` : ''}<ul>${x.map(e => `<li>${f(e)}</li>`).join('')}</ul>${tr(l => A[l].em[j])}</div>`).join('')}</div>
+ <div class="tip"><b>Mots qui l’accompagnent souvent</b>${typo(t.mo.join(', ').replace(/\?, /g,'?, '))}</div></section>
+ <section class="p" id="s-fo">${hd('Comment le former')}<div class="fo">${t.fo.map(x => `<span>${typo(x)}</span>`).join('+')}</div><p class="w">${f(t.ft)}</p>${tr(l => A[l].ft).replaceAll('"tr"', '"tr w"')}</section>
+ <section class="p" id="s-co"><h2>Conjugaison</h2><div class="cards">${t.ve.map(v => card(v, t.k, v, '#verbe-' + SLUG[v])).join('')}</div>
+ <div class="pick" style="margin-top:22px"><label for="vsel">Voir un autre verbe à ce temps</label>${combo('vsel', 'prendre')}<small>${COUNT} verbes : choisissez ou tapez.</small></div><div class="cards" id="vout">${card('prendre', t.k, 'prendre', '#verbe-prendre', 1)}</div></section>
+ <section class="p exc" id="s-ex">${hd('Exceptions et cas particuliers')}<div class="use">${t.ex.map(([h,p],j) => `<div><h3>${typo(h)}</h3><p style="color:inherit">${f(p)}</p>${tr(l => A[l].ex[j])}</div>`).join('')}</div></section>
+ <section class="p" id="s-pi">${hd('Erreurs fréquentes')}<div class="err">${t.pi.map(([x,y,w],j) => `<div><p><s>${typo(x)}</s></p><p>${f(y)}</p><small>${typo(w)}</small>${tr(l => A[l].pi[j])}</div>`).join('')}</div>
+ <div class="tip"><b>Bon à savoir</b>${typo(t.no)}${tr(l => A[l].no)}</div></section>
+ <section class="p qz" id="s-qz"><h2>Exercice</h2>${t.qz.map(([q,o],n) => `<div><p>${typo(q.replace('___','_____'))}</p><div class="o">${o.map((x,j) => `<button data-q="${n}" data-o="${j}">${typo(x)}</button>`).join('')}</div><output></output></div>`).join('')}</section>
+ <nav class="pn" aria-label="Temps voisins">${a ? `<a class="${a.m}" href="#${a.id}"><small>Précédent</small>${a.n}</a>` : `<a class="non" href="#temps"><small>Retour</small>Carte des temps</a>`}${b ? `<a class="${b.m}" href="#${b.id}"><small>Suivant</small>${b.n}</a>` : `<a class="non" href="#choisir"><small>Suivant</small>Choisir le bon temps</a>`}</nav>
+ </div></div></article>`; };
+
+const tab = (h, r) => `<table class="stack"><thead><tr>${h.map(x => `<th>${x}</th>`).join('')}</tr></thead><tbody>${r.map(l => `<tr>${l.map(x => `<td>${f(x)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+const choose = () => `<article class="ind"><div class="pad home"><div class="in"><h1>Choisir le bon temps</h1><p class="lead">Les hésitations les plus courantes, avec une question simple pour trancher.</p>
+ <section class="p">${hd('Passé composé ou imparfait ?')}<p class="w" style="margin-bottom:14px">${typo(`Demandez-vous : est-ce que l'action fait avancer l'histoire ? Oui : passé composé. Non, c'est le décor : imparfait.`)}</p>${tr(l => AIDE.choisir[l][0]).replaceAll('"tr"', '"tr w"')}${tab(['Situation','Temps','Exemple'],[
+ ['Un événement, une fois','Passé composé','Samedi, j\'*ai visité* un appartement.'],['Une habitude','Imparfait','Le samedi, je *visitais* des appartements.'],['Une durée fermée (pendant, de… à…)','Passé composé','Il *a plu* pendant trois jours.'],['Un décor, un état','Imparfait','Il *pleuvait* et j\'*étais* fatigué.'],['Une action en cours, puis une interruption','Imparfait + passé composé','Je *cuisinais* quand elle *est arrivée*.'],['Un changement soudain','Passé composé','Tout à coup, j\'*ai eu* peur.']])}
+ <div class="tip"><b>Le sens de certains verbes change</b>${f(`Je *savais* la réponse (je la connaissais). J'*ai su* la réponse hier (je l'ai apprise). Je *devais* partir (c'était prévu). J'*ai dû* partir (j'ai été obligé, et je suis parti).`)}</div></section>
+ <section class="p">${hd('Les phrases avec si')}<p class="w" style="margin-bottom:14px">Dans une condition, il n’y a jamais de futur ni de conditionnel juste après si.</p>${tr(l => AIDE.choisir[l][1]).replaceAll('"tr"', '"tr w"')}${tab(['Situation','Après si','Résultat','Exemple'],[
+ ['Toujours vrai','Présent','Présent','Si on *chauffe* la glace, elle *fond*.'],['Possible dans le futur','Présent','Futur ou impératif','Si tu *viens*, je *ferai* un gâteau.'],['Imaginaire aujourd\'hui','Imparfait','Conditionnel présent','Si j\'*avais* une voiture, j\'*irais* au chalet.'],['Impossible : c\'est passé','Plus-que-parfait','Conditionnel passé','Si j\'*avais su*, je *serais venu*.']])}
+ <div class="tip"><b>Si pour une question indirecte</b>${f(`Quand si veut dire « oui ou non », le futur et le conditionnel sont possibles : je me demande s'il *viendra*.`)}</div></section>
+ <section class="p">${hd('Indicatif ou subjonctif ?')}<p class="w" style="margin-bottom:14px">Présentez-vous un fait ? Indicatif. Réagissez-vous à une idée (volonté, émotion, doute) ? Subjonctif.</p>${tr(l => AIDE.choisir[l][2]).replaceAll('"tr"', '"tr w"')}${tab(['Indicatif','Subjonctif'],[
+ ['Je pense qu\'il *est* là.','Je ne pense pas qu\'il *soit* là.'],['J\'espère que tu *viendras*.','Je souhaite que tu *viennes*.'],['Il est certain qu\'elle *a* raison.','Il est possible qu\'elle *ait* raison.'],['Après qu\'il *est parti*…','Avant qu\'il *parte*…'],['Parce qu\'il *fait* froid…','Bien qu\'il *fasse* froid…'],['Je sais que tu *peux* le faire.','Je veux que tu *puisses* le faire.']])}</section>
+ <section class="p">${hd('Futur proche ou futur simple ?')}${tr(l => AIDE.choisir[l][3]).replaceAll('"tr"', '"tr w"')}${tab(['Situation','Temps','Exemple'],[
+ ['Bientôt, ou déjà décidé','Futur proche','Je *vais déménager* en juillet.'],['Plus lointain, prévision, promesse','Futur simple','Un jour, je *vivrai* à la campagne.'],['Après quand, dès que','Futur simple','Quand tu *arriveras*, appelle-moi.'],['À l\'oral, dans le doute','Futur proche','On *va voir*.']])}
+ <div class="tip"><b>Au négatif</b>${f(`Au Québec, on entend très souvent le futur simple dans une phrase négative, même à l'oral : je *n'irai pas*.`)}</div></section>
+ <section class="p">${hd('Rapporter des paroles au passé')}${tr(l => AIDE.choisir[l][4]).replaceAll('"tr"', '"tr w"')}${tab(['Paroles directes','Avec « il a dit que »'],[
+ ['Présent : « Je *travaille*. »','Imparfait : il a dit qu\'il *travaillait*.'],['Passé composé : « J\'*ai fini*. »','Plus-que-parfait : il a dit qu\'il *avait fini*.'],['Futur : « Je *viendrai*. »','Conditionnel : il a dit qu\'il *viendrait*.'],['Impératif : « *Attendez*. »','De + infinitif : il a dit d\'*attendre*.']])}</section>
+ <nav class="pn"><a class="non" href="#temps"><small>Retour</small>Carte des temps</a><a class="non" href="#verbe-etre"><small>Suivant</small>Conjugueur</a></nav></div></div></article>`;
+
+const verb = v => `<div class="pad home"><div class="in"><h1>${typo(v[0].toUpperCase() + v.slice(1))}</h1><p>${G(v)}</p><p class="lead">Auxiliaire : <b>${auxDe(v)}</b>${DOUBLE.has(v) ? ' (avoir avec un complément direct)' : ''}.${spec(v)[0] === '-' ? '' : ` Participe passé : <b>${spec(v)[0]}</b>.`}</p>
+ <div class="pick" style="margin-top:18px"><label for="vgo">Changer de verbe</label>${combo('vgo', v)}<small>${COUNT} verbes : choisissez ou tapez.</small></div>${note(v, conj(v, 'pr')) ? `<div class="tip">${typo(note(v, conj(v, 'pr')))}</div>` : ''}
+ ${NIVEAUX.map(([n], i) => `<section class="p"><h2>${n}</h2><div class="cards">${T.filter(t => t.v === i).map(t => card(v, t.k, t.n, '#' + t.id).replace('class="card', `class="${t.m} card`)).join('')}</div></section>`).join('')}
+ <p style="padding-block:26px 50px" class="w">${auxDe(v) === 'être' && !IL.has(v) ? typo(`Les lettres entre parenthèses montrent l'accord : je suis parti (un homme), je suis partie (une femme). Avec il, pas de e ni de s : il est parti. Avec elle : elle est partie.`) : ''}</p></div></div>`;
+
+const side = $('nav.side');
+side.innerHTML = `<a class="non" href="#accueil"><i class="dot"></i>Accueil</a><a class="non" href="#temps"><i class="dot"></i>Carte des temps</a>` + NIVEAUX.map(([n], i) => `<h3>${n}</h3>${T.filter(t => t.v === i).map(t => `<a class="${t.m}" href="#${t.id}"><i class="dot"></i>${t.n}</a>`).join('')}`).join('') + `<h3>Outils</h3><a class="non" href="#choisir"><i class="dot"></i>Choisir le bon temps</a><a class="non" data-v href="#verbe-etre"><i class="dot"></i>Conjugueur</a>`
+  + RUBRIQUES.filter(r => pagesDe(r).length).map(r => `<h3>${r.n}</h3>${pagesDe(r).map(p => `<a class="${r.c}" href="#${p.id}"><i class="dot"></i>${typo(p.n)}</a>`).join('')}`).join('');
+
+const menu = o => { document.body.classList.toggle('open', o); $('#menu').setAttribute('aria-expanded', o); $('#menu').textContent = o ? 'Fermer' : 'Sommaire'; };
+let cur;
+const route = first => { const h = location.hash.slice(1), v = h.startsWith('verbe-') && UNSLUG[h.slice(6)]; cur = by[h]; const pg = PAGES.find(p => p.id === h), rb = RUBRIQUES.find(r => r.id === h);
+  $('#app').innerHTML = cur ? tense(cur) : v ? verb(v) : h === 'choisir' ? choose() : h === 'temps' ? home() : pg ? page(pg) : rb ? rubrique(rb) : hub();
+  side.querySelectorAll('a').forEach(a => { const on = v ? a.hasAttribute('data-v') : a.getAttribute('href') === '#' + (cur || pg || rb ? h : 'accueil'); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
+    if (on && side.clientHeight) { const y = a.offsetTop; if (y < side.scrollTop || y > side.scrollTop + side.clientHeight - 60) side.scrollTop = y - 120; } });
+  menu(false); $('#res').hidden = true; scrollTo(0, 0);
+  const m = $('.map'); if (m && m.scrollWidth > m.clientWidth) m.scrollLeft = m.scrollWidth * .546 - m.clientWidth / 2;
+  if (first !== true) $('#app').focus({preventScroll: true}); };
+addEventListener('hashchange', route); route(true);
+$('#menu').onclick = () => menu(!document.body.classList.contains('open'));
+
+document.addEventListener('click', e => { const b = e.target.closest('button');
+  if (b?.dataset.go) document.getElementById(b.dataset.go).scrollIntoView({behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'});
+  if (b?.dataset.lg) { const box = b.closest('section, .top'), on = box.dataset.aide !== b.dataset.lg; on ? box.dataset.aide = b.dataset.lg : delete box.dataset.aide;
+    box.querySelectorAll('[data-lg]').forEach(x => x.setAttribute('aria-pressed', on && x === b)); }
+  if (b?.dataset.o) { const [, , ok, why] = cur.qz[b.dataset.q], box = b.closest('.o'), good = +b.dataset.o === ok;
+    [...box.children].forEach((x, j) => { x.disabled = true; if (j === ok) x.className = 'y'; }); if (!good) b.className = 'n';
+    box.nextElementSibling.innerHTML = `<b>${good ? 'Exact.' : 'Pas tout à fait.'}</b> ${typo(why)}`; }
+  if (!e.target.closest('.find')) $('#res').hidden = true; });
+
+const pickVerb = (inp, v) => { inp.dataset.v = v; closeList(inp);
+  if (inp.id === 'vsel') $('#vout').innerHTML = card(v, cur.k, v, '#verbe-' + SLUG[v], 1); else location.hash = 'verbe-' + SLUG[v]; };
+const listOf = inp => document.getElementById(inp.id + '-l');
+const closeList = inp => { const l = listOf(inp); if (l) l.hidden = true; inp.setAttribute('aria-expanded', 'false'); inp.removeAttribute('aria-activedescendant'); inp.value = lab(inp.dataset.v); if (document.activeElement === inp) inp.select(); };
+// Un mot anglais entier trouve aussi le verbe : « eat » mène à manger
+const inEn = (v, q) => q.length > 1 && gl(v).slice(3).toLowerCase().split(/[^a-z']+/).includes(q.replace(/^to /, ''));
+// À l'ouverture, le champ ne garde que le verbe, prêt à être remplacé
+const openAll = inp => { inp.value = inp.dataset.v; inp.select(); openList(inp, ''); };
+const openList = (inp, q) => { const l = listOf(inp); let rows, n = 0;
+  if (!q) rows = [['h', 'Les plus fréquents'], ...FREQ.map(v => ['v', v]), ['h', 'Tous les verbes, de A à Z'], ...VERBS.map(v => ['v', v])];
+  else { const a = [], b = [], c = []; VERBS.forEach((v, i) => { if (BARE[i].startsWith(q) || KEY[i].startsWith(q)) a.push(v); else if (BARE[i].includes(q)) b.push(v); else if (inEn(v, q)) c.push(v); });
+    const exact = v => plain(simple(v)) === q ? 0 : FREQ.includes(v) ? 1 : 2; a.sort((x, y) => exact(x) - exact(y)); const top = x => x.filter(v => exact(v) < 2), low = x => x.filter(v => exact(v) === 2); rows = [...top(a), ...top(c), ...low(a), ...low(c), ...b].map(v => ['v', v]); }
+  const more = () => { l.insertAdjacentHTML('beforeend', rows.slice(n, n + 200).map(([t, v], i) => t === 'h' ? `<p>${v}</p>` : `<div role="option" id="${inp.id}-o${n + i}" data-pick="${v}">${typo(v)}${G(v)}</div>`).join('')); n += 200; };
+  l.innerHTML = rows.length ? '' : '<p>Aucun verbe trouvé.</p>'; more(); l.hidden = false; l.scrollTop = 0; inp.setAttribute('aria-expanded', 'true');
+  l.onscroll = () => { if (n < rows.length && l.scrollTop + l.clientHeight > l.scrollHeight - 400) more(); };
+  if (q) active(inp, l.querySelector('[role=option]')); };
+const active = (inp, o) => { listOf(inp).querySelector('.on')?.classList.remove('on'); if (o) { o.classList.add('on'); o.scrollIntoView({block: 'nearest'}); inp.setAttribute('aria-activedescendant', o.id); } };
+const isCombo = e => e.target.closest?.('.combo')?.querySelector('input');
+$('#app').addEventListener('focusin', e => { const i = isCombo(e); if (i && e.target === i) { openAll(i); listOf(i).scrollIntoView({block: 'nearest'}); } });
+$('#app').addEventListener('focusout', e => { const i = isCombo(e); if (i) closeList(i); });
+$('#app').addEventListener('mousedown', e => { const i = isCombo(e); if (!i) return; if (e.target.closest('.list')) e.preventDefault(); else if (document.activeElement === i && listOf(i).hidden) openAll(i); });
+$('#app').addEventListener('click', e => { const o = e.target.closest('[data-pick]'); if (o) pickVerb(isCombo(e), o.dataset.pick); });
+$('#app').addEventListener('input', e => { const i = isCombo(e); if (i) openList(i, plain(i.value)); });
+$('#app').addEventListener('keydown', e => { const i = isCombo(e); if (!i) return; const l = listOf(i), on = l.querySelector('.on');
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (l.hidden) return openAll(i); let o = on; do o = o ? (e.key === 'ArrowDown' ? o.nextElementSibling : o.previousElementSibling) : l.firstElementChild; while (o && !o.dataset.pick); if (o) active(i, o); }
+  if (e.key === 'Enter' && !l.hidden && on) { e.preventDefault(); pickVerb(i, on.dataset.pick); }
+  if (e.key === 'Escape') closeList(i); });
+
+// L'onglet de la section visible reste en évidence
+const spy = () => { const bar = $('.sec'); if (!bar) return; const y = bar.getBoundingClientRect().bottom + 24, bs = [...bar.querySelectorAll('button')];
+  let on = bs[0]; for (const b of bs) if (document.getElementById(b.dataset.go).getBoundingClientRect().top <= y) on = b;
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) on = bs.at(-1);
+  if (on.hasAttribute('aria-current')) return; bs.forEach(b => b.removeAttribute('aria-current')); on.setAttribute('aria-current', 'true');
+  bar.scrollLeft = on.offsetLeft - bar.clientWidth / 2 + on.offsetWidth / 2; };
+addEventListener('scroll', spy, {passive: true}); addEventListener('hashchange', spy); spy();
+
+// Index inversé : forme → verbe et temps
+const RADP = VERBS.map(v => plain(RAD[simple(v)])), NF = new Set(FREQ);
+const forms = q => { const ws = q.split(/[ ']/); // seuls les verbes dont le radical commence un des mots sont conjugués
+  return VERBS.filter((v, i) => ws.some(w => w.startsWith(RADP[i]))).flatMap(v => T.flatMap(t => (conj(v, t.k) || []).map(([p, x]) => ({w: plain(x.replace(/\((e|s|es)\)/g, '')), s: x, p, v, t}))).filter(o => o.w === q)).sort((a, b) => NF.has(b.v) - NF.has(a.v)); };
+const search = () => { const q = plain($('#q').value).replace(/^(que |qu')?(je |j'|tu |il |elle |on |nous |vous |ils |elles )(?=.)/, ''), r = $('#res'); if (!q) { r.hidden = true; return; }
+  const a = T.filter(t => plain(t.n + ' ' + MODES[t.m]).includes(q)).slice(0, 6).map(t => `<a href="#${t.id}">${t.n}${t.m === 'ind' ? ' <small>Indicatif</small>' : ''}</a>`);
+  PAGES.filter(x => plain(x.n + ' ' + x.res).includes(q)).slice(0, 6).forEach(x => a.push(`<a href="#${x.id}">${typo(x.n)} <small>${RUBRIQUES.find(r => r.id === x.r).n}</small></a>`));
+  const b = VERBS.filter((v, i) => BARE[i].startsWith(q) || KEY[i].startsWith(q)).sort((x, y) => (plain(simple(y)) === q) - (plain(simple(x)) === q) || NF.has(y) - NF.has(x)).slice(0, 6).map(v => `<a href="#verbe-${SLUG[v]}">${typo(v)} <small lang="en">${gl(v)}</small></a>`);
+  const d = VERBS.filter((v, i) => !BARE[i].startsWith(q) && inEn(v, q)).sort((x, y) => NF.has(y) - NF.has(x)).slice(0, 6).map(v => `<a href="#verbe-${SLUG[v]}">${typo(v)} <small lang="en">${gl(v)}</small></a>`);
+  const c = q.length > 1 ? forms(q).slice(0, 12).map(o => `<a href="#${o.t.id}"><b>${typo(/^(que |qu'|j')?/.test(o.p) && !['nf','ge','ip','ia'].includes(o.t.k) ? o.p + (o.p.endsWith("'") ? '' : ' ') + o.s : o.s)}</b><br><small>${typo(o.v)} (<span lang="en">${gl(o.v)}</span>), ${o.t.n.toLowerCase()}</small></a>`) : [];
+  r.innerHTML = [...c, ...a, ...b, ...d].join('') || '<p>Aucun résultat.</p>'; r.hidden = false; };
+$('#q').addEventListener('input', search); $('#q').addEventListener('focus', search);
+$('#q').addEventListener('keydown', e => { if (e.key === 'Enter') { const a = $('#res a'); if (a && !$('#res').hidden) { location.hash = a.getAttribute('href'); $('#res').hidden = true; } } if (e.key === 'Escape') $('#res').hidden = true; });
+$('#res').addEventListener('click', e => { if (e.target.closest('a')) { $('#res').hidden = true; } });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
